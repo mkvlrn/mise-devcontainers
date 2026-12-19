@@ -1,10 +1,10 @@
 [tools]
-"github:o2sh/onefetch" = "3.3.0"
+"github:o2sh/onefetch" = "3.4.0"
 eza = "0.23.5"
-fastfetch = "2.72.0"
-github-cli = "2.106.1"
+fastfetch = "2.73.0"
+github-cli = "2.108.0"
 jq = "1.8.2"
-usage = "7.5.0"
+usage = "7.6.1"
 oh-my-posh = "33.4.2"
 
 [settings]
