@@ -1,11 +1,11 @@
 [tools]
-"github:o2sh/onefetch" = "3.3.0"
+"github:o2sh/onefetch" = "3.5.0"
 eza = "0.23.5"
-fastfetch = "2.72.0"
-github-cli = "2.106.1"
+fastfetch = "2.73.1"
+github-cli = "2.108.0"
 jq = "1.8.2"
-usage = "7.5.0"
-oh-my-posh = "33.4.2"
+usage = "7.7.0"
+oh-my-posh = "33.4.4"
 
 [settings]
 minimum_release_age = "1d"
